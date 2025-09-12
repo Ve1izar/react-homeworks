@@ -4,7 +4,10 @@ import CityInfo from "./pages/CityInfo";
 import MainAttraction from "./pages/MainAttraction";
 import OtherAttractions from "./pages/OtherAttractions";
 import Photos from "./pages/Photos";
+import RegisterForm from "./pages/RegisterForm";
 import "./App.css";
+
+
 
 export default function App() {
   return (
@@ -17,6 +20,7 @@ export default function App() {
             <li><Link to="/main">Найвідоміша пам'ятка</Link></li>
             <li><Link to="/others">Інші пам'ятки</Link></li>
             <li><Link to="/photos">Фотографії</Link></li>
+            <li><Link to="/register">Реєстрація</Link></li>
           </ul>
         </nav>
 
@@ -26,6 +30,7 @@ export default function App() {
             <Route path="/main" element={<MainAttraction />} />
             <Route path="/others" element={<OtherAttractions />} />
             <Route path="/photos" element={<Photos />} />
+            <Route path="/register" element={<RegisterForm />} />
           </Routes>
         </div>
       </div>
